@@ -1,8 +1,48 @@
 # RNAexpression
 Pythonic Approach to analyse RNA Expression
 
+## Building the Executable
+
+### Option 1: Using the Build Script (Recommended)
+
+**For Linux/Mac:**
+```bash
+./build.sh
+```
+
+**For Windows:**
+```batch
+build.bat
+```
+
+The executable will be created in the `dist/` directory.
+
+### Option 2: Manual Build
+
+1. Install required dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+2. Build the executable:
+```bash
+pyinstaller --clean --onefile RNAexpression.spec
+```
+
+3. Find your executable in the `dist/` directory:
+   - Linux/Mac: `dist/RNAexpression`
+   - Windows: `dist/RNAexpression.exe`
+
+### Running the Executable
+
+Simply double-click the executable or run it from the command line:
+```bash
+./dist/RNAexpression  # Linux/Mac
+dist\RNAexpression.exe  # Windows
+```
+
 ## Setting Up the Analysis Workflow:
-Create 1 CSV file for input (User to define path in main.py)
+Create 1 CSV file for input (the program will prompt you for the file path)
 These files serve as inputs to the program and data here should be considered transient 
 
 ## Conducting the Analysis 

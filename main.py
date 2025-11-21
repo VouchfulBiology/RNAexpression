@@ -5,7 +5,8 @@ import matplotlib.pyplot as plt
 
 def RNAexpression_analyser():
     # 1 Read the file. User to define path
-    df_unclean = pd.read_csv(r"C:\Users\joelc\OneDrive\Desktop\Input\RT-qPCR_input.csv")
+    file_path = input("Enter the path to your RT-qPCR CSV file: ").strip()
+    df_unclean = pd.read_csv(file_path)
 
     # 2 Load in Data
     df = df_unclean[df_unclean["Content"] == "Unkn"]
